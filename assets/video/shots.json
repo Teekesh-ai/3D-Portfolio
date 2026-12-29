@@ -1,0 +1,222 @@
+{
+ "animation": [
+  {
+   "title": "Pako",
+   "note": "Axe combo, leap and ground slam",
+   "start": 3.0,
+   "end": 5.75
+  },
+  {
+   "title": "Fire swordsman",
+   "note": "Sword attack",
+   "start": 5.75,
+   "end": 8.45
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "Punch and kick combo",
+   "start": 8.45,
+   "end": 11.45
+  },
+  {
+   "title": "Earth tank",
+   "note": "Ground slam",
+   "start": 11.45,
+   "end": 13.15
+  },
+  {
+   "title": "Pako",
+   "note": "Dual dagger finisher",
+   "start": 13.15,
+   "end": 14.55
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "Baseball bat combo",
+   "start": 14.55,
+   "end": 16.55
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "Folding chair attacks",
+   "start": 16.55,
+   "end": 19.25
+  },
+  {
+   "title": "Archer",
+   "note": "Bow attack",
+   "start": 19.25,
+   "end": 20.95
+  },
+  {
+   "title": "Queen healer",
+   "note": "Staff spin and victory pose",
+   "start": 20.95,
+   "end": 23.15
+  },
+  {
+   "title": "Earth tank",
+   "note": "Run cycle",
+   "start": 23.15,
+   "end": 25.15
+  },
+  {
+   "title": "Fire swordsman",
+   "note": "Run cycle",
+   "start": 25.15,
+   "end": 27.15
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "Run cycle",
+   "start": 27.15,
+   "end": 29.65
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "Run cycle",
+   "start": 29.65,
+   "end": 32.15
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "One dance, three characters",
+   "start": 32.15,
+   "end": 34.65
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "One emote, four characters",
+   "start": 34.65,
+   "end": 37.15
+  },
+  {
+   "title": "KTRL Rush",
+   "note": "Run cycle",
+   "start": 37.15,
+   "end": 38.95
+  },
+  {
+   "title": "KTRL Rush",
+   "note": "Jump",
+   "start": 38.95,
+   "end": 40.15
+  },
+  {
+   "title": "KTRL Rush",
+   "note": "Get up",
+   "start": 40.15,
+   "end": 41.43
+  },
+  {
+   "title": "KTRL Rush",
+   "note": "Victory wave",
+   "start": 41.43,
+   "end": 42.77
+  },
+  {
+   "title": "Horror game",
+   "note": "Sword attack, third and first person",
+   "start": 42.77,
+   "end": 44.52
+  },
+  {
+   "title": "Fire swordsman",
+   "note": "Victory pose",
+   "start": 44.52,
+   "end": 46.42
+  },
+  {
+   "title": "Pako",
+   "note": "Front deflect with the axe",
+   "start": 46.42,
+   "end": 47.42
+  },
+  {
+   "title": "Pako",
+   "note": "Finisher, spinning leap and slam",
+   "start": 47.42,
+   "end": 48.92
+  }
+ ],
+ "rigging": [
+  {
+   "title": "Earth tank",
+   "note": "Controls, skeleton and final mesh",
+   "start": 3.0,
+   "end": 11.0
+  },
+  {
+   "title": "Fire swordsman",
+   "note": "Control rig in motion",
+   "start": 11.0,
+   "end": 15.0
+  },
+  {
+   "title": "Pako",
+   "note": "Full body control rig",
+   "start": 15.0,
+   "end": 19.0
+  },
+  {
+   "title": "Pako",
+   "note": "One attack set, three weapons",
+   "start": 19.0,
+   "end": 22.0
+  },
+  {
+   "title": "Pako",
+   "note": "Control rig from two angles",
+   "start": 22.0,
+   "end": 25.0
+  },
+  {
+   "title": "Earth tank",
+   "note": "Ground slam with rig controls",
+   "start": 25.0,
+   "end": 26.6
+  },
+  {
+   "title": "Queen healer",
+   "note": "Staff spin with rig controls",
+   "start": 26.6,
+   "end": 28.55
+  },
+  {
+   "title": "Archer",
+   "note": "Bow attack with rig controls",
+   "start": 28.55,
+   "end": 30.15
+  },
+  {
+   "title": "Archer",
+   "note": "Victory animation with rig controls",
+   "start": 30.15,
+   "end": 31.9
+  },
+  {
+   "title": "Earth tank",
+   "note": "Victory pose, final animation",
+   "start": 31.9,
+   "end": 33.8
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "Dance emote",
+   "start": 33.8,
+   "end": 35.8
+  },
+  {
+   "title": "KTRL SMASH",
+   "note": "One emote, four characters",
+   "start": 35.8,
+   "end": 38.3
+  },
+  {
+   "title": "Pako",
+   "note": "Axe combo, leap and ground slam",
+   "start": 38.3,
+   "end": 41.05
+  }
+ ]
+}

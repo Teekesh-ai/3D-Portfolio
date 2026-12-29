@@ -1,0 +1,13 @@
+@font-face { font-family: "Anek Latin"; src: url(fonts/anek-latin.woff2) format("woff2"); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap; }
+@page { size: A4; margin: 14mm 16mm; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 1rem/1.42 "Anek Latin", system-ui, sans-serif; color: #1d1a3d; background: #211d52; padding: 1.5rem 1rem 3rem; }
+a { color: inherit; } :focus-visible { outline: 3px solid #1b8f86; outline-offset: 3px; }
+.tools { max-width: 52rem; margin: 0 auto 1rem; display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; color: #fff1e4; font-weight: 600; } .tools a { padding: .4rem 0; }
+main { max-width: 52rem; margin: auto; background: #fff; padding: clamp(1.4rem, 5vw, 3.2rem); border-radius: 14px; }
+h1 { font-size: 2.5rem; font-weight: 800; font-stretch: 120%; letter-spacing: -.02em; line-height: 1; } .role { font-size: 1.2rem; font-weight: 650; margin: .4rem 0; }
+.reach { display: flex; flex-wrap: wrap; gap: .1rem 1.3rem; margin-bottom: 1rem; } .reach a { overflow-wrap: anywhere; }
+h2 { font-size: 1.12rem; font-weight: 750; font-stretch: 110%; color: #9a2459; margin: 1.15rem 0 .35rem; padding-top: .55rem; border-top: 1.5px solid #ddd6ea; break-after: avoid; }
+ul { padding-left: 1.05rem; } li { margin: .22rem 0; break-inside: avoid; } i { font-style: normal; color: #5b5780; }
+.jobs { list-style: none; padding: 0; } .jobs li { margin: .4rem 0; } .jobs div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; } .jobs time { color: #5b5780; } .jobs p { color: #5b5780; }
+@media print { body { background: none; padding: 0; font-size: 9.6pt; } .tools { display: none; } main { padding: 0; max-width: none; border-radius: 0; } h1 { font-size: 24pt; } .reach a { text-decoration: none; } }

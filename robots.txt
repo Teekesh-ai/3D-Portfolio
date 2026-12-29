@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://teekesh-ai.github.io/3D-Portfolio/sitemap.xml
