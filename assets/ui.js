@@ -32,7 +32,7 @@ const start = (v) => v.play().catch(() => {});
 document.querySelector('.tabs').hidden = false; root.classList.add('js-tabs'); show('animation');
 document.querySelector('.tabs').addEventListener('click', (e) => { if (e.target.dataset.tab) start(show(e.target.dataset.tab)); });
 function watch(key) { if (location.hash !== '#showreel') go('#showreel'); else route(true); if (plain()) document.getElementById('showreel').scrollIntoView(); start(show(key)); }
-addEventListener('portfolio:watch', () => watch('animation'));
+addEventListener('portfolio:watch', (e) => watch(e.detail || 'animation'));
 const clock = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
 fetch('assets/video/shots.json').then((r) => (r.ok ? r.json() : null)).then((all) => {
   for (const r of reels) {
