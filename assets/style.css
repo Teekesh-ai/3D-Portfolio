@@ -46,7 +46,8 @@ dl { margin: 1.2rem 0 2rem; } dt { font-weight: 700; margin-top: 1rem; } dd { ma
 .jobs { list-style: none; padding: 0; margin-top: 1.4rem; } .jobs li { display: grid; padding: .85rem 0; margin: 0; border-top: 2px solid #fff1e42b; } .jobs span, .jobs time, .jobs p { color: var(--soft); } .jobs p { margin-top: .3rem; }
 .sketches { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; } .sketches img { width: 100%; height: auto; border-radius: 14px; }
 .films { display: grid; grid-template-columns: 1fr 1.58fr; gap: 1rem; align-items: start; margin-top: 1rem; } .film { margin: 0; } .film.tall { grid-row: span 2; } .film video { width: 100%; height: auto; display: block; border-radius: 14px; background: #000; } .film figcaption { margin-top: .5rem; font-weight: 600; line-height: 1.25; }
-@media (max-width: 40rem) { .films { grid-template-columns: 1fr; } }
+.film.beside { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1.58fr; gap: 1rem; } .film.beside figcaption { align-self: center; font-size: 1.15rem; } .film span { display: block; margin-top: .4rem; font-size: 1rem; font-weight: 400; line-height: 1.45; color: var(--soft); max-width: 26rem; }
+@media (max-width: 40rem) { .films, .film.beside { grid-template-columns: 1fr; gap: 1rem; } .film.beside { gap: 0; } }
 .reach { display: grid; gap: .6rem; } .reach a { font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 700; color: var(--blue); overflow-wrap: anywhere; }
 .close { display: none; }
 
