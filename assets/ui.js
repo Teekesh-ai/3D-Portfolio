@@ -6,6 +6,7 @@ const quiet = () => document.querySelectorAll('video').forEach((v) => v.pause())
 let cameFrom = null, current = null;
 
 function route(focus) {
+  if (location.hash === '#sketchbook') history.replaceState(null, '', location.pathname + location.search + '#personal'); // old name of the page
   const id = location.hash.slice(1), open = sections.find((s) => s.id === id), quick = /[?&]quick\b/.test(location.search) || id === 'quick';
   const switched = quick !== root.classList.contains('page-view');
   root.classList.toggle('page-view', quick); view.textContent = quick ? 'Studio view' : 'Quick view';
@@ -14,6 +15,7 @@ function route(focus) {
   document.querySelectorAll('nav a').forEach((a) => a.toggleAttribute('aria-current', a.hash === '#' + id));
   if (!plain() && id !== 'showreel') quiet();
   if (!plain() && current && current !== open) current.querySelectorAll('.player').forEach((p) => p.replaceWith(p.clip));
+  if (!plain() && current && current !== open) current.querySelectorAll('video').forEach((v) => v.pause());
   current = open || null;
   dispatchEvent(new CustomEvent('portfolio:open', { detail: open ? id : null }));
   if (switched) { quiet(); dispatchEvent(new Event('portfolio:view')); if (open) open.scrollIntoView(); else scrollTo(0, 0); }
@@ -50,6 +52,7 @@ fetch('assets/video/shots.json').then((r) => (r.ok ? r.json() : null)).then((all
 
 // ---------- trailers and clips load only when asked ----------
 const PLAYER = { yt: (id) => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`, vimeo: (id) => `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1` };
+document.addEventListener('play', (e) => document.querySelectorAll('video').forEach((v) => { if (v !== e.target) v.pause(); }), true);
 document.addEventListener('click', (e) => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
   const clip = e.target.closest('.clip'), a = e.target.closest('a[href^="#"]');

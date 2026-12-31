@@ -45,13 +45,15 @@ article p { margin-top: .3rem; color: var(--soft); } .links { display: flex; fle
 dl { margin: 1.2rem 0 2rem; } dt { font-weight: 700; margin-top: 1rem; } dd { margin: 0; font-size: 1.2rem; color: var(--soft); } section ul { padding-left: 1.1rem; margin-top: .6rem; } section li { margin: .25rem 0; }
 .jobs { list-style: none; padding: 0; margin-top: 1.4rem; } .jobs li { display: grid; padding: .85rem 0; margin: 0; border-top: 2px solid #fff1e42b; } .jobs span, .jobs time, .jobs p { color: var(--soft); } .jobs p { margin-top: .3rem; }
 .sketches { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; } .sketches img { width: 100%; height: auto; border-radius: 14px; }
+.films { display: grid; grid-template-columns: 1fr 1.58fr; gap: 1rem; align-items: start; margin-top: 1rem; } .film { margin: 0; } .film.tall { grid-row: span 2; } .film video { width: 100%; height: auto; display: block; border-radius: 14px; background: #000; } .film figcaption { margin-top: .5rem; font-weight: 600; line-height: 1.25; }
+@media (max-width: 40rem) { .films { grid-template-columns: 1fr; } }
 .reach { display: grid; gap: .6rem; } .reach a { font-size: clamp(1.15rem, 2vw, 1.45rem); font-weight: 700; color: var(--blue); overflow-wrap: anywhere; }
 .close { display: none; }
 
 /* Studio view: sections slide in beside the object they belong to */
 .has-room:not(.page-view) .page-intro { display: none; }
 .has-room:not(.page-view) section { position: fixed; z-index: 4; top: 5.4rem; right: clamp(1rem, 3vw, 2.5rem); max-height: calc(100% - 6.5rem); width: min(44vw, 34rem); overflow-y: auto; overscroll-behavior: contain; background: var(--paper); border-radius: 26px; padding: 1.6rem 2rem 2.2rem; outline: 0; visibility: hidden; opacity: 0; translate: 3rem 0; transition: opacity .3s, translate .45s cubic-bezier(.2,.8,.2,1), visibility 0s .3s; }
-.has-room:not(.page-view) #showreel { width: min(60vw, 58rem); }
+.has-room:not(.page-view) #showreel { width: min(60vw, 58rem); } .has-room:not(.page-view) #personal { width: min(52vw, 44rem); }
 .js-tabs .reel h3 { display: none; }
 .has-room:not(.page-view) section.open { visibility: visible; opacity: 1; translate: 0; transition-delay: .18s, .18s, 0s; }
 .has-room:not(.page-view) .close { display: block; margin: 0 0 1.3rem; background: #fff1e41f; font-weight: 600; padding: .55rem 1rem .43rem; border-radius: 99px; }
@@ -78,7 +80,7 @@ html:not(.has-room) .quick { display: none; }
   .intro { top: 1rem; bottom: auto; right: 1rem; } .intro h1 { font-size: 2.5rem; margin-bottom: .5rem; } .intro p { font-size: 1.05rem; margin-bottom: .8rem; } .cta { font-size: 1.1rem; padding: .7rem 1.3rem .55rem; }
   .play { left: 1rem; right: 1rem; bottom: 1rem; justify-content: center; } .play p, .marks [data-mark=showreel] { display: none; }
   .marks a { font-size: .8rem; padding: .4rem .6rem .3rem; } .marks a::after { content: ''; position: absolute; inset: -.45rem -.1rem; }
-  .has-room:not(.page-view) section, .has-room:not(.page-view) #showreel { top: 34%; left: 0; right: 0; bottom: 0; max-height: none; width: auto; border-radius: 24px 24px 0 0; padding: 1.2rem 1.2rem 2rem; translate: 0 3rem; }
+  .has-room:not(.page-view) section, .has-room:not(.page-view) #showreel, .has-room:not(.page-view) #personal { top: 34%; left: 0; right: 0; bottom: 0; max-height: none; width: auto; border-radius: 24px 24px 0 0; padding: 1.2rem 1.2rem 2rem; translate: 0 3rem; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); } .face { width: 7rem; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
